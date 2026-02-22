@@ -2,12 +2,68 @@
 <html>
 <head>
 <meta charset="UTF-8">
-<title>Insert title here</title>
+<title>Lista de la Compra</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<h1>LISTA DE LA COMPRA</h1>
-<div class="tabla1">
+	<h1>LISTA DE LA COMPRA</h1>
+	<hr>
 
-</div>
+	<div class="tabla1">
+		<div class="manzana">
+			<h3>MANZANA</h3>
+			<img
+				src="https://upload.wikimedia.org/wikipedia/commons/1/15/Red_Apple.jpg"
+				alt="Manzana"> <br>
+			<button id="b_manzana">Agregar</button>
+		</div>
+
+		<div class="Leche">
+			<h3>LECHE</h3>
+			<img
+				src="https://th.bing.com/th/id/OIP.W_tMNfd4QP4p3NgEZ2fHYQHaE8?w=246&h=180&c=7&r=0&o=7&pid=1.7&rm=3"
+				alt="Leche"> <br>
+			<button id="b_leche">Agregar</button>
+		</div>
+
+		<div class="pan">
+			<h3>PAN</h3>
+			<img
+				src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=200"
+				alt="Pan"> <br>
+			<button id="b_pan">Agregar</button>
+		</div>
+
+		<div class="cafe">
+			<h3>CAFÉ</h3>
+			<img
+				src="https://upload.wikimedia.org/wikipedia/commons/4/45/A_small_cup_of_coffee.JPG"
+				alt="Cafe"> <br>
+			<button id="b_cafe">Agregar</button>
+		</div>
+	</div>
+
+	<div class="ticket">
+		<h2>TICKET DE LA COMPRA</h2>
+		<table>
+			<thead>
+				<tr>
+					<th>Producto</th>
+					<th>Cantidad</th>
+					<th>Coste</th>
+					<th>Acción</th>
+				</tr>
+			</thead>
+			<tbody id="cuerpo-tabla"></tbody>
+			<tfoot>
+				<tr>
+					<th colspan="3">TOTAL</th>
+					<td id="total-final">0.00€</td>
+				</tr>
+			</tfoot>
+		</table>
+	</div>
+
+	<script src="js.js"></script>
 </body>
 </html>
